@@ -185,7 +185,7 @@ SHELLY_3EM_GENERATION=gen2
 METER_POWER_SIGN=normal
 ```
 
-Diese Werte sind Startwerte aus `.env`; danach kannst du Messgeraet-Typ, Shelly-Adresse, Generation, Timeout und Stromrichtung auf `/settings` aendern. Die Aenderungen werden in SQLite gespeichert und ohne Container-Neustart wirksam. Dein Shelly unter `192.168.178.252` antwortet als Shelly Pro/Gen2 per RPC, daher ist `SHELLY_3EM_GENERATION=gen2` passend.
+Diese Werte sind Startwerte aus `.env`; danach kannst du Messgeraet-Typ, Shelly-Adresse, Generation, Timeout und Stromrichtung auf `/settings` aendern. Die Aenderungen werden in SQLite gespeichert und ohne Container-Neustart wirksam. Fuer Shelly Pro/Gen2 per RPC ist `SHELLY_3EM_GENERATION=gen2` passend.
 
 Wenn die Stromrichtung deiner Wandler invertiert ist, setze `METER_POWER_SIGN=inverted` oder waehle auf der Website `Invertiert`. Shelly 3EM Gen1 wird über `/status` gelesen, Shelly Pro/Gen2 über `EM.GetStatus`; bei `auto` versucht der Adapter beides. Bei Meter-Fehlern setzt der Regler keine Leistungserhöhung.
 
