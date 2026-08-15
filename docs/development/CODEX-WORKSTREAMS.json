@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Thomash100/Global/main/docs/development/CODEX-PROJECTS.schema.json",
+  "schemaVersion": 1,
+  "registryVersion": "1.0.0",
+  "generatedAt": "2026-08-15T14:00:00+02:00",
+  "identityStandard": "global.development.identity@1.0.0",
+  "sourcePolicy": {
+    "scope": "project-local",
+    "localRepository": "Thomash100/Growatt_Dat",
+    "globalRegistry": "https://github.com/Thomash100/Global/blob/main/docs/development/CODEX-PROJECTS.json",
+    "localStateWins": true,
+    "historyRewriteAllowed": false
+  },
+  "statusValues": [
+    "PLANNED",
+    "ACTIVE",
+    "TECHNICALLY_COMPLETE",
+    "MANUAL_REVIEW_REQUIRED",
+    "BLOCKED",
+    "READY_FOR_NEXT",
+    "INTEGRATED",
+    "RELEASED",
+    "SUPERSEDED"
+  ],
+  "projects": [
+    {
+      "projectCode": "GROW",
+      "projectName": "Growatt Datenerfassung",
+      "repositories": [
+        {
+          "repository": "Thomash100/Growatt_Dat",
+          "role": "primary-automation",
+          "defaultBranch": "main",
+          "status": "ACTIVE",
+          "note": null
+        }
+      ],
+      "workstreams": [
+        {
+          "workstreamId": "GROW-GATE",
+          "workstreamName": "Growatt Gateway und MQTT",
+          "chatTitle": "GROW-GATE – Growatt – Gateway und MQTT",
+          "repository": "Thomash100/Growatt_Dat",
+          "identityState": "LEGACY_UNPHASED",
+          "phasePolicy": "legacy-gaps",
+          "currentPhase": null,
+          "lastCompletedPhase": null,
+          "nextPlannedPhase": null,
+          "status": "BLOCKED",
+          "branch": "main",
+          "pullRequest": null,
+          "manualGate": null,
+          "phases": [],
+          "historicalIds": [],
+          "legacyReferences": [
+            "NEO/NOAH Roadmap"
+          ],
+          "blockedReason": "Erste kanonische Phase muss vor dem nächsten Auftrag reserviert werden."
+        }
+      ]
+    }
+  ]
+}
